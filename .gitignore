@@ -14,3 +14,4 @@ wheels/
 .envrc
 *.out
 *.err
+criticality/.DS_Store
